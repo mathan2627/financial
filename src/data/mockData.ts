@@ -1,0 +1,68 @@
+import { Transaction } from '../types';
+
+export const MOCK_TRANSACTIONS: Transaction[] = [
+  {
+    id: '1',
+    date: '2024-03-01',
+    category: 'Salary',
+    amount: 5000,
+    type: 'income',
+    description: 'Monthly paycheck',
+  },
+  {
+    id: '2',
+    date: '2024-03-02',
+    category: 'Rent',
+    amount: 1500,
+    type: 'expense',
+    description: 'Apartment rent',
+  },
+  {
+    id: '3',
+    date: '2024-03-05',
+    category: 'Groceries',
+    amount: 200,
+    type: 'expense',
+    description: 'Weekly shopping',
+  },
+  {
+    id: '4',
+    date: '2024-03-10',
+    category: 'Freelance',
+    amount: 800,
+    type: 'income',
+    description: 'Web design project',
+  },
+  {
+    id: '5',
+    date: '2024-03-12',
+    category: 'Dining Out',
+    amount: 60,
+    type: 'expense',
+    description: 'Dinner with friends',
+  },
+  {
+    id: '6',
+    date: '2024-03-15',
+    category: 'Utilities',
+    amount: 150,
+    type: 'expense',
+    description: 'Electricity and water',
+  },
+  {
+    id: '7',
+    date: '2024-03-20',
+    category: 'Travel',
+    amount: 300,
+    type: 'expense',
+    description: 'Weekend trip',
+  },
+  {
+    id: '8',
+    date: '2024-03-25',
+    category: 'Subscription',
+    amount: 15,
+    type: 'expense',
+    description: 'Netflix',
+  },
+];
